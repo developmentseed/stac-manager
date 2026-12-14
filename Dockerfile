@@ -19,7 +19,7 @@ RUN npm i
 RUN npm run all:build
 
 # The runtime image only serves static files: no Node.js, npm or node_modules.
-FROM docker.io/nginx/nginx-unprivileged:1.31.8-alpine-slim@sha256:2f293597c9eea53645c61d70942d32b544a8007aeb586e0237e6ad637323b81b
+FROM docker.io/nginx/nginx-unprivileged:1.31.11-alpine-slim@sha256:9a8911e851d2d43483d4972312b9b46da6f05afb5ac5d28e77ddcf0710d829dc
 
 WORKDIR /app
 
